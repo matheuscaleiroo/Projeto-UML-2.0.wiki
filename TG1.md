@@ -27,6 +27,7 @@ Caso de Uso: Agendar Corte
 
 Nesse caso apos o usuario escolher uma data e horario disponivel ele ira agendar o corte e portanto atualizar o sistema
 
+![image](https://github.com/matheuscaleiroo/Projeto-UML-2.0/assets/143469851/69221feb-b480-40c9-a597-a74c64eb9281)
 
 TG1 - Caso de Uso
 ![UseCaseDiagram1](https://github.com/matheuscaleiroo/Projeto-UML-2.0/assets/143469851/cbc74fb0-2e16-43eb-8a91-6316a0263134)
